@@ -51,10 +51,10 @@ div#results {
   margin: 16px 0 4px;
 }
 
-.ul {
-  font: 12px/16px 'Open Sans';
-  /* cursor: pointer; */
+ul {
   color: #000;
+  list-style-type: none;
+  padding-inline: 0;
 }
 
 .colorKey,
