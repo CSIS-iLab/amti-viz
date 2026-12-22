@@ -2,7 +2,7 @@ Highcharts.chart('hcContainer', {
   // Load Data in from Google Sheets
   data: {
     googleAPIKey: 'AIzaSyACszxQur7wd4Q6_qDlwJHr6_KX4jIc0Tw',
-    googleSpreadsheetKey: '1h-mbEvI-8UR8QTbgsjmaAt0FGnN_PCsXGAiWtfTbYM8',
+    googleSpreadsheetKey: '13-wDgQE2ICqlhwrjhHDZ1tk4W8N4BKCuxi0VTBIzm0M',
     googleSpreadsheetRange: 'Sheet1'
   },
   // General Chart Options
